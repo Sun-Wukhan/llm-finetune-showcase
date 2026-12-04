@@ -1,0 +1,19 @@
+{
+  "task": "distilbert-sst2-finetune",
+  "base_model": "distilbert-base-uncased",
+  "dataset": "stanfordnlp/sst2",
+  "train_size": 2500,
+  "eval_size_during_training": 500,
+  "epochs": 2.0,
+  "batch_size": 16,
+  "learning_rate": 2e-05,
+  "max_length": 64,
+  "seed": 42,
+  "train_loss": 0.3468413884472695,
+  "train_runtime_seconds": 834.2149,
+  "eval_accuracy_during_training": 0.86,
+  "eval_f1_during_training": 0.8708487084870848,
+  "eval_loss_during_training": 0.3513262867927551,
+  "wall_time_seconds": 875.7,
+  "device": "cpu"
+}

@@ -1,0 +1,39 @@
+{
+  "model_dir": "/home/hatch/workspace/llm-finetune-showcase/outputs/distilbert-sst2",
+  "held_out_split": "stanfordnlp/sst2 validation (full, not used for training)",
+  "n_examples": 872,
+  "accuracy": 0.8635321100917431,
+  "f1_binary": 0.8716289104638619,
+  "precision_macro": 0.8668055799496506,
+  "recall_macro": 0.8626652353287867,
+  "per_class": {
+    "negative": {
+      "precision": 0.897172236503856,
+      "recall": 0.8154205607476636,
+      "f1": 0.8543451652386781,
+      "support": 428
+    },
+    "positive": {
+      "precision": 0.8364389233954451,
+      "recall": 0.9099099099099099,
+      "f1": 0.8716289104638619,
+      "support": 444
+    }
+  },
+  "confusion_matrix": [
+    [
+      349,
+      79
+    ],
+    [
+      40,
+      404
+    ]
+  ],
+  "confusion_matrix_labels": [
+    "negative",
+    "positive"
+  ],
+  "eval_wall_time_seconds": 89.2,
+  "device": "cpu"
+}

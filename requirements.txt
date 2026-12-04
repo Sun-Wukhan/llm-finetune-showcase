@@ -1,0 +1,13 @@
+# Versions actually used for the runs recorded in results/ (Python 3.12, CPU).
+# Install torch from the CPU wheel index first:
+#   pip install torch==2.15.0+cpu --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+transformers==5.26.0
+datasets==5.2.0
+peft==0.22.0
+accelerate==1.16.0
+scikit-learn==1.9.1
+numpy==2.5.5
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface_hub==2.6.0

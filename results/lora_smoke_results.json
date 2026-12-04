@@ -1,0 +1,24 @@
+{
+  "run_type": "smoke test only - not a full LoRA fine-tune",
+  "base_model": "distilgpt2",
+  "lora_config": {
+    "r": 4,
+    "lora_alpha": 8,
+    "target_modules": [
+      "c_attn"
+    ]
+  },
+  "corpus_examples": 32,
+  "max_steps": 10,
+  "total_params_before_lora": 81912576,
+  "total_params_with_adapter": 81986304,
+  "trainable_params": 73728,
+  "trainable_percent": 0.0899,
+  "loss_first_logged": 4.395534038543701,
+  "loss_last_logged": 4.477809906005859,
+  "train_loss_average": 4.544134330749512,
+  "adapter_saved_to": "/home/hatch/workspace/llm-finetune-showcase/outputs/lora-distilgpt2",
+  "adapter_reload_ok": true,
+  "wall_time_seconds": 88.5,
+  "device": "cpu"
+}

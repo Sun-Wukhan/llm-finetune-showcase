@@ -1,0 +1,4 @@
+positive  0.9844  An instant classic, funny and moving from start to finish.
+negative  0.9706  A tedious, predictable mess that wastes its talented cast.
+positive  0.9844  The performances are superb and the story kept me hooked.
+negative  0.9563  I fell asleep twice, it is that boring.
